@@ -1,0 +1,73 @@
+{
+  "name": "Arise #820",
+  "description": "A sealed relic on Solana. Burn $Arise to mint; evolve Relic → Semi-Awaken → Awakened. High-fantasy anime: spirit weapon toward elf goddess form.",
+  "image": "https://frybagivxx-gif.github.io/arise-relic/generated/820.webp",
+  "external_url": "https://frybagivxx-gif.github.io/arise-relic/820.json",
+  "attributes": [
+    {
+      "trait_type": "Stage",
+      "value": "Relic"
+    },
+    {
+      "trait_type": "Form",
+      "value": "Staff"
+    },
+    {
+      "trait_type": "Culture",
+      "value": "Halcyra"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Ember Bias"
+    },
+    {
+      "trait_type": "Vessel",
+      "value": "Glacier Binding"
+    },
+    {
+      "trait_type": "Seal",
+      "value": "Bonded"
+    },
+    {
+      "trait_type": "Field",
+      "value": "Still Room"
+    },
+    {
+      "trait_type": "Pedestal",
+      "value": "Floating"
+    }
+  ],
+  "properties": {
+    "evolution_seed": "0xd8b2cf682fbbe4eaa033bc0a870867283145dd8af04a66ec494c2501f2a67c2c",
+    "expression_roll": "Calm Watch",
+    "grid_plate": "staff-glacier-judgment.png",
+    "grid_match": "form_vessel",
+    "compose_stack": [
+      "field",
+      "pedestal",
+      "vessel",
+      "seal",
+      "form",
+      "element_fx",
+      "state_fx"
+    ],
+    "render": {
+      "size": "2048x2048",
+      "format": "png",
+      "ground": "dark"
+    },
+    "trait_set": "solana-v1",
+    "form_assignment": "form-quota-v1",
+    "form_tier": "Rare",
+    "culture": "Halcyra",
+    "grid_plate_note": "image is per-token P1 Relic composite (Field→Pedestal→Form→Vessel→Element→Seal), not form-only plate or P3 elf art",
+    "creators": [
+      {
+        "address": "6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt",
+        "share": 100
+      }
+    ],
+    "image_mode": "p1_trait_composite"
+  },
+  "seller_fee_basis_points": 250
+}

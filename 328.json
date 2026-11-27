@@ -1,0 +1,74 @@
+{
+  "name": "Arise #328",
+  "description": "A sealed relic on Solana. Burn $Arise to mint; evolve Relic → Semi-Awaken → Awakened. High-fantasy anime: spirit weapon toward elf goddess form.",
+  "image": "https://frybagivxx-gif.github.io/arise-relic/generated/328.webp",
+  "external_url": "https://frybagivxx-gif.github.io/arise-relic/328.json",
+  "attributes": [
+    {
+      "trait_type": "Stage",
+      "value": "Relic"
+    },
+    {
+      "trait_type": "Form",
+      "value": "Lantern"
+    },
+    {
+      "trait_type": "Culture",
+      "value": "Wenmora"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Ember Bias"
+    },
+    {
+      "trait_type": "Vessel",
+      "value": "Crimson Filigree"
+    },
+    {
+      "trait_type": "Seal",
+      "value": "Awakened"
+    },
+    {
+      "trait_type": "Field",
+      "value": "Summoning Circle"
+    },
+    {
+      "trait_type": "Pedestal",
+      "value": "Bare Stone"
+    }
+  ],
+  "properties": {
+    "evolution_seed": "0xf8ee2c124dde087753d83a3c1f4c0d5d40eaf8d0f87ab1c87e3e17d5870e7985",
+    "expression_roll": "Soft Challenge",
+    "grid_plate": "lantern.png",
+    "grid_match": "p1_form_placeholder",
+    "compose_stack": [
+      "field",
+      "pedestal",
+      "vessel",
+      "seal",
+      "form",
+      "element_fx",
+      "state_fx"
+    ],
+    "render": {
+      "size": "2048x2048",
+      "format": "png",
+      "ground": "dark"
+    },
+    "trait_set": "solana-v1",
+    "form_assignment": "form-quota-v1",
+    "form_tier": "Rare",
+    "culture": "Wenmora",
+    "p3_image": "p1_form_placeholder",
+    "grid_plate_note": "image is per-token P1 Relic composite (Field→Pedestal→Form→Vessel→Element→Seal), not form-only plate or P3 elf art",
+    "creators": [
+      {
+        "address": "6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt",
+        "share": 100
+      }
+    ],
+    "image_mode": "p1_trait_composite"
+  },
+  "seller_fee_basis_points": 250
+}

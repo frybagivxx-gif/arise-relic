@@ -1,0 +1,74 @@
+{
+  "name": "Arise #2371",
+  "description": "A sealed relic on Solana. Burn $Arise to mint; evolve Relic → Semi-Awaken → Awakened. High-fantasy anime: spirit weapon toward elf goddess form.",
+  "image": "https://frybagivxx-gif.github.io/arise-relic/generated/2371.webp",
+  "external_url": "https://frybagivxx-gif.github.io/arise-relic/2371.json",
+  "attributes": [
+    {
+      "trait_type": "Stage",
+      "value": "Relic"
+    },
+    {
+      "trait_type": "Form",
+      "value": "Karambit"
+    },
+    {
+      "trait_type": "Culture",
+      "value": "Orchessa"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Frost Bias"
+    },
+    {
+      "trait_type": "Vessel",
+      "value": "Glacier Binding"
+    },
+    {
+      "trait_type": "Seal",
+      "value": "Warming"
+    },
+    {
+      "trait_type": "Field",
+      "value": "Still Room"
+    },
+    {
+      "trait_type": "Pedestal",
+      "value": "Gold Reliquary"
+    }
+  ],
+  "properties": {
+    "evolution_seed": "0xc77626616c8d9e8a94e050ce6ca122df95df4ce6484731322b56da70e94596fa",
+    "expression_roll": "Calm Watch",
+    "grid_plate": "karambit.png",
+    "grid_match": "p1_form_placeholder",
+    "compose_stack": [
+      "field",
+      "pedestal",
+      "vessel",
+      "seal",
+      "form",
+      "element_fx",
+      "state_fx"
+    ],
+    "render": {
+      "size": "2048x2048",
+      "format": "png",
+      "ground": "dark"
+    },
+    "trait_set": "solana-v1",
+    "form_assignment": "form-quota-v1",
+    "form_tier": "Uncommon",
+    "culture": "Orchessa",
+    "p3_image": "p1_form_placeholder",
+    "grid_plate_note": "image is per-token P1 Relic composite (Field→Pedestal→Form→Vessel→Element→Seal), not form-only plate or P3 elf art",
+    "creators": [
+      {
+        "address": "6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt",
+        "share": 100
+      }
+    ],
+    "image_mode": "p1_trait_composite"
+  },
+  "seller_fee_basis_points": 250
+}

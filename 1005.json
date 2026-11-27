@@ -1,0 +1,74 @@
+{
+  "name": "Arise #1005",
+  "description": "A sealed relic on Solana. Burn $Arise to mint; evolve Relic → Semi-Awaken → Awakened. High-fantasy anime: spirit weapon toward elf goddess form.",
+  "image": "https://frybagivxx-gif.github.io/arise-relic/generated/1005.webp",
+  "external_url": "https://frybagivxx-gif.github.io/arise-relic/1005.json",
+  "attributes": [
+    {
+      "trait_type": "Stage",
+      "value": "Relic"
+    },
+    {
+      "trait_type": "Form",
+      "value": "Karambit"
+    },
+    {
+      "trait_type": "Culture",
+      "value": "Orchessa"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Full Ember"
+    },
+    {
+      "trait_type": "Vessel",
+      "value": "Navy Relic"
+    },
+    {
+      "trait_type": "Seal",
+      "value": "Hollow"
+    },
+    {
+      "trait_type": "Field",
+      "value": "Embers"
+    },
+    {
+      "trait_type": "Pedestal",
+      "value": "Bare Stone"
+    }
+  ],
+  "properties": {
+    "evolution_seed": "0xb8a1e76200e8f36bb5b03e594f1b9c5b85c4926f5807bf62f952b88a70b44949",
+    "expression_roll": "Judgment",
+    "grid_plate": "karambit.png",
+    "grid_match": "p1_form_placeholder",
+    "compose_stack": [
+      "field",
+      "pedestal",
+      "vessel",
+      "seal",
+      "form",
+      "element_fx",
+      "state_fx"
+    ],
+    "render": {
+      "size": "2048x2048",
+      "format": "png",
+      "ground": "dark"
+    },
+    "trait_set": "solana-v1",
+    "form_assignment": "form-quota-v1",
+    "form_tier": "Uncommon",
+    "culture": "Orchessa",
+    "p3_image": "p1_form_placeholder",
+    "grid_plate_note": "image is per-token P1 Relic composite (Field→Pedestal→Form→Vessel→Element→Seal), not form-only plate or P3 elf art",
+    "creators": [
+      {
+        "address": "6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt",
+        "share": 100
+      }
+    ],
+    "image_mode": "p1_trait_composite"
+  },
+  "seller_fee_basis_points": 250
+}

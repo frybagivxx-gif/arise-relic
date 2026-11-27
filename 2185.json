@@ -1,0 +1,73 @@
+{
+  "name": "Arise #2185",
+  "description": "A sealed relic on Solana. Burn $Arise to mint; evolve Relic → Semi-Awaken → Awakened. High-fantasy anime: spirit weapon toward elf goddess form.",
+  "image": "https://frybagivxx-gif.github.io/arise-relic/generated/2185.webp",
+  "external_url": "https://frybagivxx-gif.github.io/arise-relic/2185.json",
+  "attributes": [
+    {
+      "trait_type": "Stage",
+      "value": "Relic"
+    },
+    {
+      "trait_type": "Form",
+      "value": "Sword"
+    },
+    {
+      "trait_type": "Culture",
+      "value": "Caldrenne"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Gravity"
+    },
+    {
+      "trait_type": "Vessel",
+      "value": "Ember Silk Wrap"
+    },
+    {
+      "trait_type": "Seal",
+      "value": "Awakened"
+    },
+    {
+      "trait_type": "Field",
+      "value": "God-Ray"
+    },
+    {
+      "trait_type": "Pedestal",
+      "value": "Floating"
+    }
+  ],
+  "properties": {
+    "evolution_seed": "0x133773df6db7b0e1f8e29f034869cd2318a1e95f759491c8ee468c0e6f9846e6",
+    "expression_roll": "Almost Smile",
+    "grid_plate": "sword-crimson-calm.png",
+    "grid_match": "form_fallback",
+    "compose_stack": [
+      "field",
+      "pedestal",
+      "vessel",
+      "seal",
+      "form",
+      "element_fx",
+      "state_fx"
+    ],
+    "render": {
+      "size": "2048x2048",
+      "format": "png",
+      "ground": "dark"
+    },
+    "trait_set": "solana-v1",
+    "form_assignment": "form-quota-v1",
+    "form_tier": "Common",
+    "culture": "Caldrenne",
+    "grid_plate_note": "image is per-token P1 Relic composite (Field→Pedestal→Form→Vessel→Element→Seal), not form-only plate or P3 elf art",
+    "creators": [
+      {
+        "address": "6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt",
+        "share": 100
+      }
+    ],
+    "image_mode": "p1_trait_composite"
+  },
+  "seller_fee_basis_points": 250
+}

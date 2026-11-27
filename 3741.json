@@ -1,0 +1,74 @@
+{
+  "name": "Arise #3741",
+  "description": "A sealed relic on Solana. Burn $Arise to mint; evolve Relic → Semi-Awaken → Awakened. High-fantasy anime: spirit weapon toward elf goddess form.",
+  "image": "https://frybagivxx-gif.github.io/arise-relic/generated/3741.webp",
+  "external_url": "https://frybagivxx-gif.github.io/arise-relic/3741.json",
+  "attributes": [
+    {
+      "trait_type": "Stage",
+      "value": "Relic"
+    },
+    {
+      "trait_type": "Form",
+      "value": "Khopesh"
+    },
+    {
+      "trait_type": "Culture",
+      "value": "Vashenne"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Aurora"
+    },
+    {
+      "trait_type": "Vessel",
+      "value": "Coal and Gold"
+    },
+    {
+      "trait_type": "Seal",
+      "value": "Bonded"
+    },
+    {
+      "trait_type": "Field",
+      "value": "Embers"
+    },
+    {
+      "trait_type": "Pedestal",
+      "value": "Gold Reliquary"
+    }
+  ],
+  "properties": {
+    "evolution_seed": "0x2bd95310e5ea6f85596be266fb19ae9aaf148d1f636823527d428f2dfa18bf0f",
+    "expression_roll": "Soft Challenge",
+    "grid_plate": "khopesh.png",
+    "grid_match": "p1_form_placeholder",
+    "compose_stack": [
+      "field",
+      "pedestal",
+      "vessel",
+      "seal",
+      "form",
+      "element_fx",
+      "state_fx"
+    ],
+    "render": {
+      "size": "2048x2048",
+      "format": "png",
+      "ground": "dark"
+    },
+    "trait_set": "solana-v1",
+    "form_assignment": "form-quota-v1",
+    "form_tier": "Uncommon",
+    "culture": "Vashenne",
+    "p3_image": "p1_form_placeholder",
+    "grid_plate_note": "image is per-token P1 Relic composite (Field→Pedestal→Form→Vessel→Element→Seal), not form-only plate or P3 elf art",
+    "creators": [
+      {
+        "address": "6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt",
+        "share": 100
+      }
+    ],
+    "image_mode": "p1_trait_composite"
+  },
+  "seller_fee_basis_points": 250
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Arise #1389",
+  "description": "A sealed relic on Solana. Burn $Arise to mint; evolve Relic → Semi-Awaken → Awakened. High-fantasy anime: spirit weapon toward elf goddess form.",
+  "image": "https://frybagivxx-gif.github.io/arise-relic/generated/1389.webp",
+  "external_url": "https://frybagivxx-gif.github.io/arise-relic/1389.json",
+  "attributes": [
+    {
+      "trait_type": "Stage",
+      "value": "Relic"
+    },
+    {
+      "trait_type": "Form",
+      "value": "Boomerang"
+    },
+    {
+      "trait_type": "Culture",
+      "value": "Daremyth"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Aurora"
+    },
+    {
+      "trait_type": "Vessel",
+      "value": "Partnership White"
+    },
+    {
+      "trait_type": "Seal",
+      "value": "Dormant"
+    },
+    {
+      "trait_type": "Field",
+      "value": "Eclipse"
+    },
+    {
+      "trait_type": "Pedestal",
+      "value": "Broken Altar"
+    }
+  ],
+  "properties": {
+    "evolution_seed": "0x594a847c0b30b86561859f5194f5cfde58fd3b3d6e7448799ed234c73dd8588a",
+    "expression_roll": "Soft Challenge",
+    "grid_plate": "boomerang.png",
+    "grid_match": "p1_form_placeholder",
+    "compose_stack": [
+      "field",
+      "pedestal",
+      "vessel",
+      "seal",
+      "form",
+      "element_fx",
+      "state_fx"
+    ],
+    "render": {
+      "size": "2048x2048",
+      "format": "png",
+      "ground": "dark"
+    },
+    "trait_set": "solana-v1",
+    "form_assignment": "form-quota-v1",
+    "form_tier": "Rare",
+    "culture": "Daremyth",
+    "p3_image": "p1_form_placeholder",
+    "grid_plate_note": "image is per-token P1 Relic composite (Field→Pedestal→Form→Vessel→Element→Seal), not form-only plate or P3 elf art",
+    "creators": [
+      {
+        "address": "6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt",
+        "share": 100
+      }
+    ],
+    "image_mode": "p1_trait_composite"
+  },
+  "seller_fee_basis_points": 250
+}

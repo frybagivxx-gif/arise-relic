@@ -1,0 +1,74 @@
+{
+  "name": "Arise #3408",
+  "description": "A sealed relic on Solana. Burn $Arise to mint; evolve Relic → Semi-Awaken → Awakened. High-fantasy anime: spirit weapon toward elf goddess form.",
+  "image": "https://frybagivxx-gif.github.io/arise-relic/generated/3408.webp",
+  "external_url": "https://frybagivxx-gif.github.io/arise-relic/3408.json",
+  "attributes": [
+    {
+      "trait_type": "Stage",
+      "value": "Relic"
+    },
+    {
+      "trait_type": "Form",
+      "value": "Madu"
+    },
+    {
+      "trait_type": "Culture",
+      "value": "Ilmarae"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Aurora"
+    },
+    {
+      "trait_type": "Vessel",
+      "value": "Glacier Binding"
+    },
+    {
+      "trait_type": "Seal",
+      "value": "Awakened"
+    },
+    {
+      "trait_type": "Field",
+      "value": "Still Room"
+    },
+    {
+      "trait_type": "Pedestal",
+      "value": "Gold Reliquary"
+    }
+  ],
+  "properties": {
+    "evolution_seed": "0x2fd247b760e6a665ebe39cd6a7569cbf13563bd0510ef0ea27f3728a85537b78",
+    "expression_roll": "Calm Watch",
+    "grid_plate": "madu.png",
+    "grid_match": "p1_form_placeholder",
+    "compose_stack": [
+      "field",
+      "pedestal",
+      "vessel",
+      "seal",
+      "form",
+      "element_fx",
+      "state_fx"
+    ],
+    "render": {
+      "size": "2048x2048",
+      "format": "png",
+      "ground": "dark"
+    },
+    "trait_set": "solana-v1",
+    "form_assignment": "form-quota-v1",
+    "form_tier": "Rare",
+    "culture": "Ilmarae",
+    "p3_image": "p1_form_placeholder",
+    "grid_plate_note": "image is per-token P1 Relic composite (Field→Pedestal→Form→Vessel→Element→Seal), not form-only plate or P3 elf art",
+    "creators": [
+      {
+        "address": "6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt",
+        "share": 100
+      }
+    ],
+    "image_mode": "p1_trait_composite"
+  },
+  "seller_fee_basis_points": 250
+}

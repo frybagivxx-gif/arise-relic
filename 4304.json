@@ -1,0 +1,74 @@
+{
+  "name": "Arise #4304",
+  "description": "A sealed relic on Solana. Burn $Arise to mint; evolve Relic → Semi-Awaken → Awakened. High-fantasy anime: spirit weapon toward elf goddess form.",
+  "image": "https://frybagivxx-gif.github.io/arise-relic/generated/4304.webp",
+  "external_url": "https://frybagivxx-gif.github.io/arise-relic/4304.json",
+  "attributes": [
+    {
+      "trait_type": "Stage",
+      "value": "Relic"
+    },
+    {
+      "trait_type": "Form",
+      "value": "Warhammer"
+    },
+    {
+      "trait_type": "Culture",
+      "value": "Torvane"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Ember Bias"
+    },
+    {
+      "trait_type": "Vessel",
+      "value": "Crimson Filigree"
+    },
+    {
+      "trait_type": "Seal",
+      "value": "Awakened"
+    },
+    {
+      "trait_type": "Field",
+      "value": "God-Ray"
+    },
+    {
+      "trait_type": "Pedestal",
+      "value": "Gold Reliquary"
+    }
+  ],
+  "properties": {
+    "evolution_seed": "0xd8423925a7a93d98d4e45a1c93323781e2287ba331b53954170f86b27a9abccc",
+    "expression_roll": "Calm Watch",
+    "grid_plate": "warhammer.png",
+    "grid_match": "p1_form_placeholder",
+    "compose_stack": [
+      "field",
+      "pedestal",
+      "vessel",
+      "seal",
+      "form",
+      "element_fx",
+      "state_fx"
+    ],
+    "render": {
+      "size": "2048x2048",
+      "format": "png",
+      "ground": "dark"
+    },
+    "trait_set": "solana-v1",
+    "form_assignment": "form-quota-v1",
+    "form_tier": "Common",
+    "culture": "Torvane",
+    "p3_image": "p1_form_placeholder",
+    "grid_plate_note": "image is per-token P1 Relic composite (Field→Pedestal→Form→Vessel→Element→Seal), not form-only plate or P3 elf art",
+    "creators": [
+      {
+        "address": "6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt",
+        "share": 100
+      }
+    ],
+    "image_mode": "p1_trait_composite"
+  },
+  "seller_fee_basis_points": 250
+}

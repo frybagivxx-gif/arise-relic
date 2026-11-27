@@ -1,0 +1,37 @@
+{
+  "name": "Dual-Conflict Unique",
+  "description": "The one-of-one Dual-Conflict relic of Arise, Solana redesign.",
+  "image": "https://frybagivxx-gif.github.io/arise-relic/special/dual-conflict-p1-solana.png",
+  "external_url": "https://frybagivxx-gif.github.io/arise-relic/4993.json",
+  "attributes": [
+    {
+      "trait_type": "Stage",
+      "value": "Relic"
+    },
+    {
+      "trait_type": "Form",
+      "value": "Dual-Conflict"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Conflict"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Unique"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "1 of 1"
+    }
+  ],
+  "seller_fee_basis_points": 250,
+  "properties": {
+    "creators": [
+      {
+        "address": "6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt",
+        "share": 100
+      }
+    ]
+  }
+}

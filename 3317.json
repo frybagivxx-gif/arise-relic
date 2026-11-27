@@ -1,0 +1,73 @@
+{
+  "name": "Arise #3317",
+  "description": "A sealed relic on Solana. Burn $Arise to mint; evolve Relic → Semi-Awaken → Awakened. High-fantasy anime: spirit weapon toward elf goddess form.",
+  "image": "https://frybagivxx-gif.github.io/arise-relic/generated/3317.webp",
+  "external_url": "https://frybagivxx-gif.github.io/arise-relic/3317.json",
+  "attributes": [
+    {
+      "trait_type": "Stage",
+      "value": "Relic"
+    },
+    {
+      "trait_type": "Form",
+      "value": "Spear"
+    },
+    {
+      "trait_type": "Culture",
+      "value": "Isvanne"
+    },
+    {
+      "trait_type": "Element",
+      "value": "Ember Bias"
+    },
+    {
+      "trait_type": "Vessel",
+      "value": "Ember Silk Wrap"
+    },
+    {
+      "trait_type": "Seal",
+      "value": "Cracking"
+    },
+    {
+      "trait_type": "Field",
+      "value": "Summoning Circle"
+    },
+    {
+      "trait_type": "Pedestal",
+      "value": "Broken Altar"
+    }
+  ],
+  "properties": {
+    "evolution_seed": "0x75b79d172d0580e37af7af6b060ccf7af83adc242a9b6ef78b9c9518ba83898e",
+    "expression_roll": "Soft Challenge",
+    "grid_plate": "spear-embersilk-calm.png",
+    "grid_match": "form_vessel",
+    "compose_stack": [
+      "field",
+      "pedestal",
+      "vessel",
+      "seal",
+      "form",
+      "element_fx",
+      "state_fx"
+    ],
+    "render": {
+      "size": "2048x2048",
+      "format": "png",
+      "ground": "dark"
+    },
+    "trait_set": "solana-v1",
+    "form_assignment": "form-quota-v1",
+    "form_tier": "Uncommon",
+    "culture": "Isvanne",
+    "grid_plate_note": "image is per-token P1 Relic composite (Field→Pedestal→Form→Vessel→Element→Seal), not form-only plate or P3 elf art",
+    "creators": [
+      {
+        "address": "6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt",
+        "share": 100
+      }
+    ],
+    "image_mode": "p1_trait_composite"
+  },
+  "seller_fee_basis_points": 250
+}

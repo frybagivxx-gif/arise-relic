@@ -1,0 +1,45 @@
+{
+  "name": "Arise",
+  "description": "Sealed relics awaken on Solana. Burn $Arise (Token-2022) to mint a spirit weapon. Generative supply uses 41 Forms, each 1:1 with an elf Culture (token attribute; not a separate roll). Then evolve through Semi-Awaken into full Awakened form. High-fantasy anime: weapon to elf goddess. Supply 4999 (4991 generative, 6 Dual Legendary, 2 Unique: Meridian #4992 and Dual-Conflict #4993; #5000 is never minted). Progressive burns: 50k P1 / 50k P2 / 100k P3.",
+  "image": "https://frybagivxx-gif.github.io/arise-relic/special/dual-conflict-p1-solana.png",
+  "external_link": "https://frybagivxx-gif.github.io/arise-relic/",
+  "seller_fee_basis_points": 250,
+  "fee_recipient": "6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt",
+  "royalty": {
+    "basis_points": 250,
+    "percent": "2.5%",
+    "recipient": "6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt"
+  },
+  "creators": [
+    {
+      "address": "6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt",
+      "share": 100
+    }
+  ],
+  "royalty_note": "2.5% (250 bps) to 6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt. Enforced on-chain by the Metaplex Core Royalties plugin that arise_burn_lite adds to the collection at initialize (250 bps, 100% to 6feM1…, no rule set). The pump.fun creator fee on $Arise trading is separate (100% to the launcher wallet D9E4…).",
+  "chain": {
+    "name": "Solana",
+    "cluster": "mainnet-beta",
+    "standard": "Metaplex Core"
+  },
+  "program_id": "TODO: arise_burn_lite program id, fill in after deploy",
+  "program_status": "not deployed",
+  "collection_address": "TODO: Metaplex Core collection address, fill in after initialize",
+  "arise_mint": "TODO: $Arise Token-2022 mint address, fill in after the pump.fun coin exists",
+  "authority": "D9E4w3Tyb7mDVoAUDQjfh8tgwRxjeNNNZB7B7bJSQdFf",
+  "base_uri": "https://frybagivxx-gif.github.io/arise-relic/",
+  "token_uri_shape": "https://frybagivxx-gif.github.io/arise-relic/{tokenId}.json",
+  "supply": 4999,
+  "buckets": {
+    "generative": 4991,
+    "dual_legendary": 6,
+    "unique": 2
+  },
+  "token_id_layout": {
+    "generative": "1-4991",
+    "meridian": 4992,
+    "dual_conflict": 4993,
+    "dual_legendary": "4994-4999",
+    "not_a_token": 5000
+  }
+}

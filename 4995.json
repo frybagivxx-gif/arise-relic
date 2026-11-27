@@ -1,0 +1,41 @@
+{
+  "name": "Dual Legendary #2",
+  "description": "Dual Legendary #2, a legendary dual relic of Arise.",
+  "image": "https://frybagivxx-gif.github.io/arise-relic/special/dual-sword-shield.png",
+  "external_url": "https://frybagivxx-gif.github.io/arise-relic/4995.json",
+  "attributes": [
+    {
+      "trait_type": "Stage",
+      "value": "Relic"
+    },
+    {
+      "trait_type": "Form",
+      "value": "Dual"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "2 of 6"
+    },
+    {
+      "trait_type": "Plate",
+      "value": "dual-sword-shield"
+    },
+    {
+      "trait_type": "DualKind",
+      "value": "Sword & Shield"
+    }
+  ],
+  "seller_fee_basis_points": 250,
+  "properties": {
+    "creators": [
+      {
+        "address": "6feM1VQgeggWiUbXCqk6o4sp77fXVSGz6MuRwmUxihzt",
+        "share": 100
+      }
+    ]
+  }
+}
